@@ -1,0 +1,1 @@
+Căn hộ [PAX RESIDENCE](https://paxresidence.vn/)
